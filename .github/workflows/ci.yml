@@ -14,4 +14,4 @@ jobs:
 
 
     - name: Build Docker image
-      run: docker build -t mydrf-api .
+      run: docker build -t mydrf-api ./django_rest_framework
