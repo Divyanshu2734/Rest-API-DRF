@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./django_rest_framework
+    container_name: django_app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./django_rest_framework:/app
+

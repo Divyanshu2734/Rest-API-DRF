@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-r(xrh!q2w=d)6365z5r+ee(u_a#%-$&!4u^qecmnzdu#i6)8_a
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     "API",
     "employee",
     "library",
+    "Book_lib",
 ]
 
 MIDDLEWARE = [
